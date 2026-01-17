@@ -1,0 +1,7 @@
+{
+  "name": "Grammar Dash - Baamboozle Style",
+  "description": "Un juego interactivo estilo Baamboozle para que los estudiantes aprendan a distinguir entre sustantivos (azul), verbos (rojo) y adjetivos (verde) de forma divertida y competitiva.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
